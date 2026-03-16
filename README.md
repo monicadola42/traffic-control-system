@@ -136,6 +136,3 @@ This project can be improved by adding:
 * IoT-based automated traffic lights
 
 ---
-
-* Computer Vision
-* Software Development
